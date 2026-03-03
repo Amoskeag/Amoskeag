@@ -1,16 +1,12 @@
-## Hi there 👋
+## Hi there 👋 I'm Amoskeag!
+I am an electrical engineer with a passion for self-driven learning and education! I want to build robots and be more involved with enviromental studies/agriculture using my engineering background.
+- 🔎 I am working on an open-source ecosystem for learning Robotics: [RoboDojo](https://github.com/Amoskeag/RoboDojo)! 
+- 🔭 I’m currently studying to get my HAM Radio Licence!
+- 🌱 I’m currently learning more about KiCAD, FreeCAD, and Embedded engineering. 
+- 👯 I’m looking to collaborate on the Cursive project in my repository.
+- 😄 Pronouns: He/Him
+- ⚡ Fun fact: Rabbits are my favorite animal.
 
-<!--
-**Amoskeag/Amoskeag** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+My personal website: <br>
+[![HomeGrown Robotics Status](https://img.shields.io/badge/homegrownrobotics.com-UP-brightgreen)](https://homegrownrobotics.com)
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
