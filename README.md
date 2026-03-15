@@ -1,7 +1,7 @@
 ## Hi there 👋 I'm Amoskeag!
 I am an electrical engineer with a passion for self-driven learning and education! I want to build robots and be more involved with enviromental studies/agriculture using my engineering background.
 - 🔎 I am working on an open-source ecosystem for learning Robotics: [RoboDojo](https://github.com/Amoskeag/RoboDojo)! 
-- 🔭 I’m currently studying to get my HAM Radio Licence!
+- 🔭 I got my technician level HAM Radio Licence, now to study for General!
 - 🌱 I’m currently learning more about KiCAD, FreeCAD, and Embedded engineering. 
 - 👯 I’m looking to collaborate on the Cursive project in my repository.
 - 😄 Pronouns: He/Him
